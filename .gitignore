@@ -1,0 +1,38 @@
+# Arduino and ESP32 build files
+build/
+.pio/
+.pioenvs/
+*.elf
+*.bin
+*.hex
+*.o
+*.map
+
+# Credentials and sensitive configuration
+secrets.h
+arduino_secrets.h
+credentials.h
+wifi_credentials.h
+config.local.h
+.env
+.env.*
+!.env.example
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.swp
+
+# Python cache
+__pycache__/
+*.pyc
